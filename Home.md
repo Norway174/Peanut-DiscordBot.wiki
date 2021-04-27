@@ -1,4 +1,5 @@
 ![](https://user-images.githubusercontent.com/4808657/116300380-222dd600-a79f-11eb-9382-032fdc6c42c7.png)
+![](https://user-images.githubusercontent.com/4808657/116310012-c6b51580-a7a9-11eb-92d7-fcb7b95b0347.png)
 # Peanut Discord Bot
 Just a general all-purpose utility Discord bot. This bot is designed for use only on my own personal channel. But feel free to use this code to learn and make your own. Coded for Node.JS.
 
