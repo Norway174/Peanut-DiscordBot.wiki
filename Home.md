@@ -12,7 +12,7 @@ The bot is still being worked on, but already now, she has some cool features;
 
 ### Commands
 
-* Help - Displays a list of all avalible commands.
+* [Help](https://github.com/Norway174/Peanut-DiscordBot/wiki/Help) - Displays a list of all avalible commands.
 * Ping - Pings the bot, to test the response time.
 * Joke - Tells a funny joke.
 * Poll - Creates a simple poll. With a set time, and people can vote by reactions.
