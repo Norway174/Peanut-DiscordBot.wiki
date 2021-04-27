@@ -1,4 +1,6 @@
 [← Home](https://github.com/Norway174/Peanut-DiscordBot/wiki)
+# Features
+[Automatic Rank Permission](https://github.com/Norway174/Peanut-DiscordBot/wiki/Automatic-rank-permission)  
 # Commands
 [Help](https://github.com/Norway174/Peanut-DiscordBot/wiki/Help)  
 [Ping](https://github.com/Norway174/Peanut-DiscordBot/wiki/Ping)  
